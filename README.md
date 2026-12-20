@@ -10,8 +10,9 @@ Plugin nhạc cho **Paper 1.21.11 / Java 21**, phát trực tiếp trong game b�
 
 1. Server **Paper 1.21.11** (hoặc bản Paper tương thích) chạy **Java 21**.
 2. Plugin **NoteBlockAPI** đã cài và bật. Plugin này cần `NoteBlockAPI.jar` trong `plugins/`, vì `plugin.yml` khai báo `depend: [NoteBlockAPI]`. Build dùng API NoteBlockAPI từ JitPack, nhưng runtime phải có plugin NoteBlockAPI.
-3. `yt-dlp.exe` và `ffmpeg.exe` cho tải/ chuyển audio từ YouTube/Spotify:
+3. `yt-dlp.exe`;`ffmpeg.exe`và deno.exe cho tải/ chuyển audio từ YouTube/Spotify:
    - Mặc định đặt trong `plugins/mdevphuoc/bin/yt-dlp.exe` và `plugins/mdevphuoc/bin/ffmpeg.exe`.
+   - Lưu Ý nếu Cách Bạn yaoj mà không có thư mục 'bin' cách bạn có thể tự tạo 1 cái rồi thêm `yt-dlp.exe`;`ffmpeg.exe`và deno.exe vào
    - Hoặc đặt đường dẫn tuyệt đối trong `config.yml` (`yt-dlp`, `ffmpeg`).
 4. `ffmpeg` phải nằm trong `PATH` hoặc được chỉ dẫn đường dẫn; plugin gọi trực tiếp file, không phụ thuộc biến môi trường `PATH`.
 
